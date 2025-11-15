@@ -1,0 +1,11 @@
+[project]
+name = "icloud-photos-semantic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pgvector>=0.4.1",
+    "psycopg>=3.2.12",
+    "sqlmodel>=0.0.27",
+]
